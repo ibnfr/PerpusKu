@@ -1,0 +1,5 @@
+// Build file level PROJECT (Sesi 1 & 2: Gradle build system).
+// Pengaturan umum untuk semua modul ada di sini.
+plugins {
+    id 'com.android.application' version '8.7.3' apply false
+}

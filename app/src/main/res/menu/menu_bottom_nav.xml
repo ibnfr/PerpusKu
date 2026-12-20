@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 3 menu bottom navigation di Dashboard (soal no. 4) -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_beranda"
+        android:icon="@drawable/ic_home"
+        android:title="@string/menu_beranda" />
+    <item
+        android:id="@+id/menu_koleksi"
+        android:icon="@drawable/ic_library_books"
+        android:title="@string/menu_koleksi" />
+    <item
+        android:id="@+id/menu_peminjaman"
+        android:icon="@drawable/ic_assignment"
+        android:title="@string/menu_peminjaman" />
+</menu>

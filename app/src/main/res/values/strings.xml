@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PerpusKu</string>
+    <string name="tagline">Perpustakaan Kampus dalam Genggaman</string>
+    <string name="versi">Versi 1.0</string>
+    <string name="cd_logo">Logo PerpusKu</string>
+
+    <!-- Login & Register -->
+    <string name="judul_login">PERPUSKU</string>
+    <string name="subjudul_login">Perpustakaan Kampus\nSilakan login untuk melanjutkan</string>
+    <string name="judul_register">REGISTER</string>
+    <string name="subjudul_register">Buat akun baru untuk melanjutkan</string>
+    <string name="label_username">Username</string>
+    <string name="label_password">Password</string>
+    <string name="label_status">Status</string>
+    <string name="hint_username">Masukkan username</string>
+    <string name="hint_password">Masukkan password</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="reset">Reset</string>
+    <string name="tanya_belum_punya_akun">Belum punya akun?</string>
+    <string name="link_buat_disini"><u>Buat disini</u></string>
+    <string name="tanya_sudah_punya_akun">Sudah punya akun?</string>
+    <string name="link_masuk_disini"><u>Masuk disini</u></string>
+    <string name="info_akun_demo">Akun demo\nAdmin: admin / admin123\nUser: user / user123</string>
+    <string name="error_username_kosong">Username wajib diisi</string>
+    <string name="error_password_kosong">Password wajib diisi</string>
+    <string name="error_akun_salah">Username atau password salah</string>
+    <string name="error_status">Status \"%1$s\" tidak sesuai dengan akun ini</string>
+    <string name="pesan_login_berhasil">Login berhasil. Selamat datang, %1$s!</string>
+
+    <!-- Dashboard -->
+    <string name="judul_dashboard">Dashboard</string>
+    <string name="logout">Logout</string>
+    <string name="menu_beranda">Beranda</string>
+    <string name="menu_koleksi">Koleksi</string>
+    <string name="menu_peminjaman">Peminjaman</string>
+    <string name="dialog_logout_judul">Logout?</string>
+    <string name="dialog_logout_pesan">Anda akan keluar dan kembali ke halaman Login.</string>
+    <string name="pesan_logout">Berhasil logout</string>
+
+    <!-- Beranda -->
+    <string name="selamat_datang">Selamat datang,</string>
+    <string name="berhasil_login">Anda berhasil login</string>
+    <string name="status_anda">Status Anda</string>
+    <string name="akses_penuh">Akses Penuh</string>
+    <string name="akses_terbatas">Akses Terbatas</string>
+    <string name="informasi_akses">Informasi Akses</string>
+    <string name="info_akses_admin">Sebagai Admin, Anda dapat mengakses semua fitur yang tersedia pada aplikasi ini.</string>
+    <string name="info_akses_user">Sebagai User, Anda hanya dapat mengakses beberapa fitur yang tersedia.</string>
+    <string name="fitur_tersedia">Fitur yang tersedia</string>
+    <string name="catatan_admin_judul">Catatan untuk User</string>
+    <string name="catatan_admin_isi">Beberapa fitur tidak dapat diakses oleh User. Fitur Kelola Buku, Anggota, Laporan, Pengaturan, dan Notifikasi hanya untuk Admin.</string>
+    <string name="catatan_user_judul">Fitur Lainnya Dibatasi</string>
+    <string name="catatan_user_isi">Beberapa fitur hanya dapat diakses oleh Admin. Hubungi pustakawan untuk informasi lebih lanjut.</string>
+
+    <!-- Fitur -->
+    <string name="fitur_kelola_buku">Kelola Buku</string>
+    <string name="ket_kelola_buku">Tambah &amp; hapus buku</string>
+    <string name="fitur_peminjaman">Peminjaman</string>
+    <string name="ket_peminjaman">Semua transaksi</string>
+    <string name="fitur_anggota">Anggota</string>
+    <string name="ket_anggota">Daftar akun</string>
+    <string name="fitur_laporan">Laporan</string>
+    <string name="ket_laporan">Ringkasan data</string>
+    <string name="fitur_pengaturan">Pengaturan</string>
+    <string name="ket_pengaturan">Atur aplikasi</string>
+    <string name="fitur_notifikasi">Notifikasi</string>
+    <string name="ket_notifikasi">Keterlambatan</string>
+    <string name="fitur_cari_buku">Cari Buku</string>
+    <string name="ket_cari_buku">Lihat koleksi</string>
+    <string name="fitur_pinjaman_saya">Pinjaman Saya</string>
+    <string name="ket_pinjaman_saya">Riwayat pinjam</string>
+    <string name="fitur_profil">Profil</string>
+    <string name="ket_profil">Data akun</string>
+    <string name="pesan_pengaturan">Halaman pengaturan (khusus Admin) belum tersedia di versi ini</string>
+    <string name="format_laporan">Jumlah judul buku: %1$d\nTotal stok tersedia: %2$d\n\nTotal transaksi: %3$d\nSedang dipinjam: %4$d\nTerlambat: %5$d</string>
+    <string name="format_notifikasi">Ada %1$d peminjaman yang melewati batas waktu pengembalian.</string>
+    <string name="format_profil">Nama: %1$s\nUsername: %2$s\nStatus: %3$s</string>
+
+    <!-- Koleksi -->
+    <string name="hint_cari">Cari judul, penulis, atau kategori</string>
+    <string name="petunjuk_koleksi_admin">Mode Admin: ketuk buku untuk menambah stok atau menghapus. Tombol + untuk menambah buku baru.</string>
+    <string name="petunjuk_koleksi_user">Ketuk buku untuk meminjam.</string>
+    <string name="format_jumlah_buku">%1$d judul buku</string>
+    <string name="format_stok">Stok: %1$d</string>
+    <string name="stok_habis">Habis</string>
+    <string name="buku_tidak_ditemukan">Buku tidak ditemukan</string>
+    <string name="format_detail_buku">Penulis: %1$s\nKategori: %2$s\nStok tersedia: %3$d</string>
+    <string name="tambah_stok">Stok +1</string>
+    <string name="dialog_hapus_judul">Hapus buku?</string>
+    <string name="dialog_hapus_pesan">Buku \"%1$s\" akan dihapus dari koleksi.</string>
+    <string name="pesan_buku_dihapus">Buku dihapus</string>
+    <string name="dialog_tambah_judul">Tambah Buku</string>
+    <string name="hint_judul_buku">Judul buku</string>
+    <string name="hint_penulis">Penulis</string>
+    <string name="hint_kategori">Kategori (opsional)</string>
+    <string name="hint_stok">Stok (default 1)</string>
+    <string name="error_wajib_diisi">Wajib diisi</string>
+    <string name="pesan_buku_ditambah">Buku berhasil ditambahkan</string>
+    <string name="pesan_stok_habis">Stok buku ini sedang habis</string>
+    <string name="format_konfirmasi_pinjam">Penulis: %1$s\nStok tersedia: %2$d\n\nPinjam buku ini selama %3$d hari?</string>
+    <string name="pinjam">Pinjam</string>
+    <string name="format_pinjam_berhasil">Buku berhasil dipinjam. Batas kembali: %1$s</string>
+    <string name="cd_tambah_buku">Tambah buku</string>
+
+    <!-- Peminjaman -->
+    <string name="judul_semua_peminjaman">Semua Peminjaman</string>
+    <string name="judul_pinjaman_saya">Pinjaman Saya</string>
+    <string name="format_ringkasan_pinjam">Aktif: %1$d · Dikembalikan: %2$d · Terlambat: %3$d</string>
+    <string name="belum_ada_peminjaman">Belum ada peminjaman</string>
+    <string name="format_peminjam">Peminjam: %1$s</string>
+    <string name="format_tanggal_pinjam">Pinjam: %1$s • Batas kembali: %2$s</string>
+    <string name="status_dipinjam">Dipinjam</string>
+    <string name="status_terlambat">Terlambat</string>
+    <string name="status_dikembalikan">Dikembalikan</string>
+    <string name="tandai_dikembalikan">Tandai dikembalikan</string>
+    <string name="dialog_kembali_judul">Buku dikembalikan?</string>
+    <string name="dialog_kembali_pesan">Tandai \"%1$s\" yang dipinjam %2$s sudah dikembalikan?</string>
+    <string name="pesan_dikembalikan">Peminjaman ditandai selesai, stok buku bertambah</string>
+
+    <!-- Umum -->
+    <string name="ya">Ya</string>
+    <string name="batal">Batal</string>
+    <string name="hapus">Hapus</string>
+    <string name="simpan">Simpan</string>
+    <string name="tutup">Tutup</string>
+</resources>

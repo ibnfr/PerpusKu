@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy">#1F3A5F</color>
+    <color name="navy_gelap">#14283F</color>
+    <color name="navy_muda">#E3EBF5</color>
+    <color name="amber">#F2A93B</color>
+    <color name="putih">#FFFFFF</color>
+    <color name="latar">#F4F6F9</color>
+    <color name="garis">#E1E6ED</color>
+    <color name="garis_input">#79747E</color>
+
+    <color name="teks_utama">#1F2933</color>
+    <color name="teks_sekunder">#667281</color>
+
+    <color name="hijau">#2E7D32</color>
+    <color name="hijau_muda">#E3F4E6</color>
+    <color name="kuning_tua">#8A5A00</color>
+    <color name="kuning_muda">#FFF1CC</color>
+    <color name="merah">#C62828</color>
+    <color name="merah_muda">#FDE3E3</color>
+
+    <color name="ic_launcher_background">#1F3A5F</color>
+</resources>

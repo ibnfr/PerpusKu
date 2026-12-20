@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Isi Spinner status (soal no. 3): 2 item, Admin dan User -->
+    <string-array name="daftar_status">
+        <item>Admin</item>
+        <item>User</item>
+    </string-array>
+</resources>
